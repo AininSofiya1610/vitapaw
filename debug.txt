@@ -1,0 +1,8 @@
+Received: id=0, user_id=16, pet_name=, age=, sex=, breed=, weight=, color=, status=, veterinarian=
+Invalid breed detected: 
+Profile ID missing from POST.
+Profile ID missing from POST.
+Profile ID missing from POST.
+Profile ID missing from POST.
+Profile ID missing from POST.
+Profile ID missing from POST.
